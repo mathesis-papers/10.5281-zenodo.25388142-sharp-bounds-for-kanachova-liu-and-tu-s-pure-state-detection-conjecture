@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "kanachova-liu-tu-pure-state-detection"
+}

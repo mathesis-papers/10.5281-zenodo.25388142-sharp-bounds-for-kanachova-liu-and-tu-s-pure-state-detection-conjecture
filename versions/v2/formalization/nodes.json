@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:kanachova-liu-tu-pure-state-detection:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "70badecc7fca07aa0b70e1202720702f7d1f9670",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/70badecc7fca07aa0b70e1202720702f7d1f9670/D5/S3/Quantum/Tomography/KanachovaLiuTuPureStateDetection.lean"
+      },
+      "lineage": "collected:kanachova-liu-tu-pure-state-detection:s1",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\M": "\\mathcal M"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kanachova-liu-tu-pure-state-detection",
+      "scope": "in_scope",
+      "statement": "For every nonzero $\\psi\\in\\C^2\\otimes\\C^3$,\n\\begin{equation}\n \\eta^\\dagger\\M(\\psi\\psi^\\dagger)\\eta=-\\Delta,\n \\qquad \\|\\eta\\|^2=N,\n \\qquad\n \\lambda_{\\min}\\bigl(\\M(\\psi\\psi^\\dagger)\\bigr)\n \\leq-\\frac{\\Delta}{N}.\n\\end{equation}\nConsequently, for every normalized entangled pure state the reconstructed\nmatrix has a strictly negative real eigenvalue and a nonzero eigenvector.\nFor a normalized pure state, its reconstruction is positive semidefinite\nif and only if the state is a product state.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "kanachova-liu-tu-pure-state-detection"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:kanachova-liu-tu-pure-state-detection:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "70badecc7fca07aa0b70e1202720702f7d1f9670",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/70badecc7fca07aa0b70e1202720702f7d1f9670/D5/S3/Quantum/Tomography/KanachovaLiuTuPureStateDetection.lean"
+      },
+      "lineage": "collected:kanachova-liu-tu-pure-state-detection:s2",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\M": "\\mathcal M"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kanachova-liu-tu-pure-state-detection",
+      "scope": "in_scope",
+      "statement": "No separable state $\\sigma$ has\n$\\M(\\sigma)=\\M(\\psi\\psi^\\dagger)$ for a normalized entangled pure vector\n$\\psi$. In the reconstruction of~\\cite{KLT}, no separable state therefore\nshares all 23 accessible parameters with such a vector.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "kanachova-liu-tu-pure-state-detection"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:kanachova-liu-tu-pure-state-detection:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "70badecc7fca07aa0b70e1202720702f7d1f9670",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/70badecc7fca07aa0b70e1202720702f7d1f9670/D5/S3/Quantum/Tomography/KanachovaLiuTuPureStateDetection.lean"
+      },
+      "lineage": "collected:kanachova-liu-tu-pure-state-detection:s3",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\M": "\\mathcal M"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kanachova-liu-tu-pure-state-detection",
+      "scope": "in_scope",
+      "statement": "Set $D=\\lambda\\mu$ and $P=\\psi\\psi^\\dagger$. Then\n\\begin{equation}\n -\\frac{\\sqrt D}{2}\\ \\leq\\ \\lambda_{\\min}(\\M(P))\\ \\leq\\\n \\frac{1-\\sqrt{1+12D}}{4}.\n\\end{equation}\nFor each $U$, each $d\\geq2$ and each pair of Schmidt weights, both endpoints\noccur. If $D>0$, $\\M(P)$ has exactly one negative eigenvalue, counted with\nmultiplicity. Equality at the lower endpoint then holds exactly when\n$\\lambda=\\mu$ or $\\langle Jb,a\\rangle=0$, with\n$\\langle x,y\\rangle=x^\\dagger y$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "kanachova-liu-tu-pure-state-detection"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:kanachova-liu-tu-pure-state-detection:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "70badecc7fca07aa0b70e1202720702f7d1f9670",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/70badecc7fca07aa0b70e1202720702f7d1f9670/D5/S3/Quantum/Tomography/KanachovaLiuTuPureStateDetection.lean"
+      },
+      "lineage": "collected:kanachova-liu-tu-pure-state-detection:s4",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\M": "\\mathcal M"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kanachova-liu-tu-pure-state-detection",
+      "scope": "in_scope",
+      "statement": "For $\\rho_p=pP+(1-p)I_{2d}/(2d)$ with $0\\leq p\\leq1$ and $D>0$,\nevery Schmidt orientation at these weights is detected exactly when\n\\begin{equation}\n p>\\frac{1}{1+(d/2)(\\sqrt{1+12D}-1)}.\n\\end{equation}\nAt or below the threshold, some orientation has a positive semidefinite\nreconstruction. For $D=0$, all orientations have a positive semidefinite\nreconstruction for every $p$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "kanachova-liu-tu-pure-state-detection"
+    }
+  ]
+}

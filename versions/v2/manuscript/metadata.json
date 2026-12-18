@@ -1,0 +1,15 @@
+{
+  "id": "kanachova-liu-tu-pure-state-detection",
+  "revision": 2,
+  "problem_ids": ["kanachova-liu-tu-2026-pure-state-detection"],
+  "topic": "The pure-state detection conjecture for incomplete qubit-qutrit tomography",
+  "title": "Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We prove the conjecture of Kanachova, Liu and Tu in Appendix G, page 9, after the verification of Proposition 1 of arXiv:2609.11151v1: their incomplete qubit-qutrit reconstruction has a negative eigenvalue for every entangled pure state. For the same map on a qubit and a d-level system, with any symmetric unitary on the second factor, the least eigenvalue at fixed reduced qubit determinant D lies between -sqrt(D)/2 and (1-sqrt(1+12D))/4. Both endpoints are attained for every D. This gives the exact fraction of a pure state above which detection survives white noise in every Schmidt basis. We also give a direct witness in arbitrary amplitude coordinates and relate the qualitative sign to the real two-qubit witness of Curty, Lewenstein and Lütkenhaus.",
+  "summary": "Sharp orientation-independent spectral bounds at fixed Schmidt weights, an exact uniform white-noise threshold, and a direct witness proof for the 23-parameter qubit-qutrit reconstruction.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/70badecc7fca07aa0b70e1202720702f7d1f9670/D5/S3/Quantum/Tomography/KanachovaLiuTuPureStateDetection.lean"
+}

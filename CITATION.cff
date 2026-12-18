@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-18"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/kanachova-liu-tu-pure-state-detection?version=2"
+license: "CC-BY-4.0"

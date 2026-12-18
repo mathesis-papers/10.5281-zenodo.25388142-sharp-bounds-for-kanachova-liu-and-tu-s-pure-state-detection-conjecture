@@ -1,0 +1,328 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={Qubit--qutrit entanglement, CC BY 4.0}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\M}{\mathcal M}
+\newcommand{\C}{\mathbb C}
+\title{Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove the conjecture of Kanachova, Liu and Tu in Appendix G, page 9,
+after the verification of Proposition 1 of arXiv:2609.11151v1: their incomplete
+qubit--qutrit reconstruction has a negative eigenvalue for every entangled
+pure state. For the same map on a qubit and a $d$-level system, with any
+symmetric unitary on the second factor, the least eigenvalue at fixed reduced
+qubit determinant $D$ lies between $-\sqrt D/2$ and
+$(1-\sqrt{1+12D})/4$. Both endpoints are attained for every $D$. This
+gives the exact fraction of a pure state above which detection survives white
+noise in every Schmidt basis. We also give a direct witness in arbitrary
+amplitude coordinates and relate the qualitative sign to the real two-qubit
+witness of Curty, Lewenstein and L\"utkenhaus.
+\end{abstract}
+
+\section{The reconstruction and the conjecture}
+Kanachova, Liu and Tu~\cite{KLT} reconstruct 23 of the 35 spin parameters
+of a qubit--qutrit state in hadronic $\Lambda\phi$ and $\Lambda K^{*0}$
+systems. They prove that the reconstruction preserves separability and
+characterizes when the measured data certify entanglement
+\cite[Theorems 1--2, pp.~3--4]{KLT}. Their remaining pure-state conjecture
+asserts that every entangled pure state is detected. A quadratic-form
+identity proves detection in arbitrary coordinates. A two-dimensional
+Schmidt-basis compression gives sharp bounds over the qutrit basis at
+fixed Schmidt weights, which determine the exact white-noise threshold
+that guarantees detection in every basis.
+
+Use the ordered qutrit basis $(|+1\rangle,|0\rangle,|-1\rangle)$ and
+label it by $0,1,2$. For a matrix $X$ on $\C^2\otimes\C^3$, define
+second-factor partial transposition by
+$(X^{T_B})_{ij,k\ell}=X_{i\ell,kj}$.
+The reconstruction in~\cite[Eq.~(3), p.~3; Eqs.~(S18)--(S19), p.~9]{KLT} is
+\begin{equation}\label{eq:map}
+ U=\begin{pmatrix}0&0&-1\\0&1&0\\-1&0&0\end{pmatrix},\qquad
+ K=I_2\otimes U,\qquad
+ \M(X)=\tfrac12\bigl(X+KX^{T_B}K^\dagger\bigr).
+\end{equation}
+Here $U=U^T=U^\dagger$ and $U^2=I_3$. In particular, $\M$ maps
+Hermitian matrices to Hermitian matrices. Partial transposition is the
+standard entanglement test of Peres~\cite{Peres}; its sufficiency for
+separability in dimension $2\times3$ is due to the
+Horodeckis~\cite{HHH}. The proof below uses the explicit map~\eqref{eq:map}
+and the finite-dimensional Hermitian spectral theorem.
+
+Write a pure vector in two rows as
+\begin{equation}\label{eq:rows}
+ \psi=|0\rangle\otimes u+|1\rangle\otimes v,
+ \qquad u,v\in\C^3,\qquad
+ N=\|u\|^2+\|v\|^2.
+\end{equation}
+For $N=1$, its density matrix is $\rho=\psi\psi^\dagger$.
+The vector is a product vector exactly when the two rows are linearly
+dependent. Introduce
+\begin{equation}\label{eq:delta}
+ \Delta=\sum_{0\leq j<k\leq2}|u_jv_k-u_kv_j|^2,
+ \qquad
+ \eta=\begin{pmatrix}U\overline v\\-U\overline u\end{pmatrix}.
+\end{equation}
+
+\begin{theorem}\label{thm:main}
+For every nonzero $\psi\in\C^2\otimes\C^3$,
+\begin{equation}\label{eq:identity}
+ \eta^\dagger\M(\psi\psi^\dagger)\eta=-\Delta,
+ \qquad \|\eta\|^2=N,
+ \qquad
+ \lambda_{\min}\bigl(\M(\psi\psi^\dagger)\bigr)
+ \leq-\frac{\Delta}{N}.
+\end{equation}
+Consequently, for every normalized entangled pure state the reconstructed
+matrix has a strictly negative real eigenvalue and a nonzero eigenvector.
+For a normalized pure state, its reconstruction is positive semidefinite
+if and only if the state is a product state.
+\end{theorem}
+
+\section{Proof and a quantitative consequence}
+\begin{proof}
+The symmetry of $U$ gives
+$\overline u^{\,T}U\overline v=
+\overline v^{\,T}U\overline u$. Hence
+$\psi^\dagger\eta=0$ and
+$\eta^\dagger\psi\psi^\dagger\eta=0$.
+Put $\xi=(\overline v,-\overline u)^T$; then $\eta=K\xi$.
+Because $K$ is unitary,
+\[
+ \eta^\dagger K(\psi\psi^\dagger)^{T_B}K^\dagger\eta
+ =\xi^\dagger(\psi\psi^\dagger)^{T_B}\xi.
+\]
+The four $3\times3$ blocks of the partial transpose are
+\[
+ (\psi\psi^\dagger)^{T_B}=
+ \begin{pmatrix}
+ \overline u u^T&\overline v u^T\\
+ \overline u v^T&\overline v v^T
+ \end{pmatrix}.
+\]
+Evaluating on $\xi$ yields, term by term,
+\[
+ \xi^\dagger(\psi\psi^\dagger)^{T_B}\xi
+ =|u^\dagger v|^2-\|u\|^2\|v\|^2
+  -\|u\|^2\|v\|^2+|u^\dagger v|^2.
+\]
+By the complex Lagrange identity,
+$\Delta=\|u\|^2\|v\|^2-|u^\dagger v|^2$. The factor $1/2$ in
+\eqref{eq:map} gives expectation $-\Delta$. Unitarity gives
+$\|\eta\|^2=N$, so the Rayleigh quotient proves~\eqref{eq:identity}.
+
+The minors all vanish exactly when the two rows are linearly dependent.
+If $u=0$ this is automatic. Otherwise choose $j$ with $u_j\ne0$ to
+obtain $v_k=(v_j/u_j)u_k$ for every $k$. Thus $\Delta>0$ for every
+entangled vector, and the Hermitian spectral theorem gives a negative
+real eigenvalue with a nonzero eigenvector.
+
+For the converse, if $\psi=a\otimes b$, then
+\begin{equation}\label{eq:product}
+ \M(\psi\psi^\dagger)=
+ aa^\dagger\otimes\tfrac12
+ \bigl(bb^\dagger+U\overline b\,b^TU^\dagger\bigr)\succeq0.
+\end{equation}
+Each term in the second factor is an outer product.
+\end{proof}
+
+For a normalized state, the reduced qubit density matrix is
+\[
+ \rho_A=\begin{pmatrix}
+ \|u\|^2&v^\dagger u\\ u^\dagger v&\|v\|^2
+ \end{pmatrix},\qquad \det\rho_A=\Delta.
+\]
+Thus, if its eigenvalues are $\lambda_1,\lambda_2$,
+\begin{equation}\label{eq:bound}
+ \lambda_{\min}(\M(\rho))\leq-\lambda_1\lambda_2.
+\end{equation}
+
+\begin{corollary}\label{cor:data}
+No separable state $\sigma$ has
+$\M(\sigma)=\M(\psi\psi^\dagger)$ for a normalized entangled pure vector
+$\psi$. In the reconstruction of~\cite{KLT}, no separable state therefore
+shares all 23 accessible parameters with such a vector.
+\end{corollary}
+\begin{proof}
+A separable state is a convex combination of product pure states.
+Linearity and~\eqref{eq:product} imply $\M(\sigma)\succeq0$ for every such
+state, whereas Theorem~\ref{thm:main} gives a negative eigenvalue for
+$\M(\psi\psi^\dagger)$. Equal accessible parameters give equal
+reconstructions by the definition of $\rho_{\rm meas}$ in~\cite{KLT}.
+\end{proof}
+
+\section{Sharp bounds at fixed Schmidt weights}
+Extend~\eqref{eq:map} to $\C^2\otimes\C^d$, with $d\geq2$ and
+$U$ any symmetric unitary on $\C^d$. In the transpose basis the map
+$Jb=U\overline b$ is an antiunitary involution. Write a normalized state
+in a qubit Schmidt basis as $\psi=\sqrt\lambda\,|0\rangle a+
+\sqrt\mu\,|1\rangle b$, where $a,b$ are orthonormal, $\lambda+\mu=1$
+and $\lambda,\mu\geq0$. Here $|i\rangle a$ denotes $|i\rangle\otimes a$.
+A qubit basis change acts on both terms of~\eqref{eq:map} by the same
+unitary conjugation because $T_B$ acts on the second factor only.
+
+\begin{theorem}\label{thm:sharp}
+Set $D=\lambda\mu$ and $P=\psi\psi^\dagger$. Then
+\begin{equation}\label{eq:sharp}
+ -\frac{\sqrt D}{2}\ \leq\ \lambda_{\min}(\M(P))\ \leq\
+ \frac{1-\sqrt{1+12D}}{4}.
+\end{equation}
+For each $U$, each $d\geq2$ and each pair of Schmidt weights, both endpoints
+occur. If $D>0$, $\M(P)$ has exactly one negative eigenvalue, counted with
+multiplicity. Equality at the lower endpoint then holds exactly when
+$\lambda=\mu$ or $\langle Jb,a\rangle=0$, with
+$\langle x,y\rangle=x^\dagger y$.
+\end{theorem}
+\begin{proof}
+Let $s=\sqrt D$ and $B=KP^{T_B}K^\dagger$. On the orthonormal vectors
+$x=|0\rangle Jb$ and $y=|1\rangle Ja$, the restriction of $B$ has zero
+diagonal and off-diagonal entries $s$. The vectors $|0\rangle Ja$ and
+$|1\rangle Jb$ are eigenvectors of $B$ with eigenvalues $\lambda$ and
+$\mu$, respectively. It vanishes on the remaining orthogonal complement.
+Adding the positive semidefinite $P$ to $B$ gives the lower bound and can
+leave at most one negative eigenvalue, since $B$ is nonnegative on the
+orthogonal complement of $x-y$. For $s>0$, equality at the lower
+bound requires a vector in the one-dimensional least eigenspace of $B$
+that is orthogonal to $\psi$. That eigenspace is spanned by $x-y$.
+Symmetry of $U$ gives $\langle Jb,a\rangle=\langle Ja,b\rangle=t$,
+so $\langle x-y,\psi\rangle=t(\sqrt\lambda-\sqrt\mu)$.
+
+The compression of $\M(P)$ to $\operatorname{span}\{x,y\}$, with
+$r=|t|^2\leq1$, is
+\begin{equation}\label{eq:compression}
+ C(r)=\frac12\left[
+ s\begin{pmatrix}0&1\\1&0\end{pmatrix}
+ +r\begin{pmatrix}\lambda&s\\s&\mu\end{pmatrix}\right].
+\end{equation}
+The Rayleigh principle gives $\lambda_{\min}(\M(P))\leq\lambda_{\min}(C(r))$.
+The matrix multiplying $r$ is positive semidefinite, so
+$\lambda_{\min}(C(r))\leq\lambda_{\min}(C(1))$. The trace and determinant
+of $C(1)$ are $1/2$ and $-3D/4$. Its least eigenvalue is the right side
+of~\eqref{eq:sharp}, which is strictly negative for $D>0$.
+
+To attain the endpoints, choose orthonormal $J$-fixed vectors $g,h$.
+Such vectors exist because each $z$ is a complex linear combination of
+$J$-fixed vectors, by writing $z=(z+Jz)/2+i(z-Jz)/(2i)$, and their inner
+products are real. Take $a=g$, $b=h$ for the lower endpoint. For the upper
+endpoint take $a=(g+ih)/\sqrt2$, $b=(g-ih)/\sqrt2$. Then $Ja=b$,
+$Jb=a$, and $\psi$ belongs to $\operatorname{span}\{x,y\}$. On its
+orthogonal complement $\M(P)=B/2$ is positive semidefinite, so the least
+eigenvalue is exactly that of $C(1)$. These arguments also give both
+endpoints at $D=0$.
+\end{proof}
+
+For $0<D<1/4$ the upper endpoint is strictly smaller than $-D$ because
+$1+12D>(1+4D)^2$. At $D=1/4$ the two sharp endpoints agree at $-1/4$.
+For imbalanced weights the half-negativity of Proposition~1
+of~\cite{KLT} holds precisely at zero overlap with the conjugated Schmidt
+vector. On real Schmidt vectors this is the overlap used in Appendix~G,
+p.~9. The sharp upper endpoint also gives the minimum possible fraction
+of the original negativity. This fraction tends to zero as $D\downarrow0$,
+whereas the bases attaining the lower endpoint retain one half.
+
+\begin{corollary}\label{cor:noise}
+For $\rho_p=pP+(1-p)I_{2d}/(2d)$ with $0\leq p\leq1$ and $D>0$,
+every Schmidt orientation at these weights is detected exactly when
+\begin{equation}\label{eq:noise}
+ p>\frac{1}{1+(d/2)(\sqrt{1+12D}-1)}.
+\end{equation}
+At or below the threshold, some orientation has a positive semidefinite
+reconstruction. For $D=0$, all orientations have a positive semidefinite
+reconstruction for every $p$.
+\end{corollary}
+\begin{proof}
+The map fixes the identity. Thus the least reconstructed eigenvalue is
+$p\lambda_{\min}(\M(P))+(1-p)/(2d)$. Use the upper endpoint
+of~\eqref{eq:sharp} for the guarantee and its attaining orientation for
+the converse. The product case follows from~\eqref{eq:product}.
+\end{proof}
+
+For $d=3$ and $D=1/4$, the threshold is $2/5$, recovering the
+reconstruction cutoff of Proposition~2 and Appendix~G, pp.~9--10,
+of~\cite{KLT} for every maximally entangled orientation. The smallest
+eigenvalue of $\rho_p^{T_B}$ is $(1-p)/6-p/2$, so the state is
+entangled for $p>1/4$ by the Peres--Horodecki criterion. Theorem~2
+of~\cite{KLT} then gives the blind interval $(1/4,2/5]$.
+
+The other family in Proposition~2 uses the projectors $P_0,P_1$ onto
+the vectors $e_0^+,e_1^+$ of Eq.~(S3), p.~6. Write
+$R_p=pP_0+(1-p)P_1$. In the two subspaces spanned by the supports of
+those vectors, the blocks of $4\M(R_p)$ have diagonal entries $(p,2p)$
+and $(2(1-p),1-p)$ and off-diagonal entries $2p-1$ and $1-2p$,
+respectively. The other two diagonal entries are $p$ and $1-p$. Both
+blocks are positive semidefinite exactly for $1-1/\sqrt2\leq p\leq1/\sqrt2$,
+by their determinants. The partial transpose of $R_p$ has a principal block
+on $|0,-1\rangle, |1,0\rangle$ with diagonal entries $0,p/2$ and
+off-diagonal entry $(1-p)/2$. Its determinant is negative for $p<1$,
+while $R_1$ is pure and entangled. This recovers the two-state blind
+interval in the same proposition.
+
+\paragraph{Relation to real two-qubit witnesses.}
+Curty, Lewenstein and L\"utkenhaus~\cite[Theorem~2, pp.~3--4 of v1]{CLL}
+showed that $(Q+Q^{T_B})/2$ is an entanglement witness for each real
+entangled two-qubit projector $Q$. This yields a second qualitative proof.
+In a $J$-fixed basis the operation $UX^TU^\dagger$ on the second factor
+is transposition. For an entangled qubit--qudit vector, select two linearly
+independent amplitude columns in that basis. Compression to those two
+coordinates commutes with transposition. An invertible matrix on the
+qubit sends the two columns to the two standard vectors divided by
+$\sqrt2$. Congruence by that matrix commutes with second-factor partial
+transposition, giving the witness of~\cite{CLL} for the real Bell projector.
+Since compression and congruence preserve positive semidefiniteness,
+the original reconstruction has a negative eigenvalue. The spectral bounds in
+Theorem~\ref{thm:sharp} use the normalized Schmidt weights directly.
+
+\paragraph{Formal statement and algebraic verification.}
+The declaration \texttt{result} in the
+\href{https://github.com/the-omega-institute/trureturing/blob/70badecc7fca07aa0b70e1202720702f7d1f9670/D5/S3/Quantum/Tomography/KanachovaLiuTuPureStateDetection.lean}{pinned Lean source}
+proves the existence of a negative real eigenvalue and a nonzero eigenvector
+for every normalized non-product complex vector, using exactly $U$ and
+$\M$ in~\eqref{eq:map}. Its helper statements establish the expectation
+identity and positivity of $\Delta$. The Rayleigh bound~\eqref{eq:bound},
+the product converse, Corollary~\ref{cor:data} and the results in
+Section~3 have written proofs. The accompanying \texttt{verify.rs} checks
+the expectation, orthogonality, norm, Lagrange and Hermiticity identities
+by exact polynomial expansion in the twelve real amplitude coordinates.
+
+\begin{thebibliography}{9}
+\bibitem{KLT}
+V. Kanachova, F. Liu and Z. Tu,
+\emph{Qubit--Qutrit Quantum Tomography of hadronic $\Lambda\phi$ and
+$\Lambda K^{*0}$ systems}, arXiv:2609.11151v1 (2026).
+\url{https://arxiv.org/abs/2609.11151v1}.
+\bibitem{Peres}
+A. Peres, \emph{Separability criterion for density matrices},
+Phys. Rev. Lett. \textbf{77}, 1413--1415 (1996).
+\href{https://doi.org/10.1103/PhysRevLett.77.1413}{doi:10.1103/PhysRevLett.77.1413}.
+\bibitem{HHH}
+M. Horodecki, P. Horodecki and R. Horodecki,
+\emph{Separability of mixed states: necessary and sufficient conditions},
+Phys. Lett. A \textbf{223}, 1--8 (1996).
+\href{https://doi.org/10.1016/S0375-9601(96)00706-2}{doi:10.1016/S0375-9601(96)00706-2}.
+\bibitem{CLL}
+M. Curty, M. Lewenstein and N. L\"utkenhaus,
+\emph{Entanglement as precondition for secure quantum key distribution},
+arXiv:quant-ph/0307151v1 (2003),
+\url{https://arxiv.org/abs/quant-ph/0307151v1}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

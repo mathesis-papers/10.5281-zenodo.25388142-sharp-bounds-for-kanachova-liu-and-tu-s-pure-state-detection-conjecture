@@ -5,13 +5,15 @@
 We prove the conjecture of Kanachova, Liu and Tu in Appendix G, page 9, after the verification of Proposition 1 of arXiv:2609.11151v1: their incomplete qubit-qutrit reconstruction has a negative eigenvalue for every entangled pure state. For the same map on a qubit and a d-level system, with any symmetric unitary on the second factor, the least eigenvalue at fixed reduced qubit determinant D lies between -sqrt(D)/2 and (1-sqrt(1+12D))/4. Both endpoints are attained for every D. This gives the exact fraction of a pure state above which detection survives white noise in every Schmidt basis. We also give a direct witness in arbitrary amplitude coordinates and relate the qualitative sign to the real two-qubit witness of Curty, Lewenstein and Lütkenhaus.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25388143](https://doi.org/10.5281/zenodo.25388143)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25388142](https://doi.org/10.5281/zenodo.25388142)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [kanachova-liu-tu-pure-state-detection](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kanachova-liu-tu-pure-state-detection?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/kanachova-liu-tu-pure-state-detection?version=2
+Haobo Ma, Wenlin Zhang (2026). Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.25388143
 
 ## Statement progress
 
